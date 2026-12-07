@@ -146,73 +146,75 @@ export const EN = {
     "Alongside frontend work, I use Unity on interactive projects and bring 3D modeling skills — a wider perspective that helps on cross-disciplinary digital products.",
 
   // ── Work experience ────────────────────────────────────────────────────────
-  "work.0.position": "Lead Engineer",
+  "work.0.position": "Expert Engineer",
   "work.0.highlights.0":
     "Built a new Role-Play product integrating SCAI (WebSockets) and AI Factory (LLMs for scoring).",
-  "work.0.highlights.1":
+
+  "work.1.position": "Lead Engineer",
+  "work.1.highlights.0":
     "Created components and widgets for Syntphony Learning Tech (PHP, Moodle, HTML, JavaScript).",
-  "work.0.highlights.2":
+  "work.1.highlights.1":
     "Shipped features for the Syntphony Immersive Experiences admin portal, including OTP login.",
-  "work.0.highlights.3":
+  "work.1.highlights.2":
     "Developed the web version of Syntphony Immersive Experiences with WebGL and Unity.",
-  "work.0.highlights.4":
+  "work.1.highlights.3":
     "Maintained Syntphony Immersive Experiences documentation (Nextra, MD/MDX).",
-  "work.0.highlights.5":
+  "work.1.highlights.4":
     "Migrated the design system for the Syntphony Immersive Experiences portal.",
-  "work.0.highlights.6":
+  "work.1.highlights.5":
     "Maintained and optimized frontend CI/CD pipelines: E2E tests, unit tests, and build performance.",
 
-  "work.1.position": "Engineer",
-  "work.1.highlights.0":
+  "work.2.position": "Engineer",
+  "work.2.highlights.0":
     "Built new features for the Allianz eCliente mobile app.",
-  "work.1.highlights.1":
+  "work.2.highlights.1":
     "Delivered an Angular fundamentals course for Allianz teams.",
-  "work.1.highlights.2":
+  "work.2.highlights.2":
     "Implemented XL insurance flows in Angular 12, fixing bugs and refactoring components (MAPFRE).",
-  "work.1.highlights.3":
+  "work.2.highlights.3":
     "Migrated styles and features for the Servihabitat portal on Liferay (CaixaBank).",
-  "work.1.highlights.4":
+  "work.2.highlights.4":
     "Built a calendar widget as a Liferay portlet (Educaixa/CaixaBank).",
-  "work.1.highlights.5":
+  "work.2.highlights.5":
     "Created SPAs for Ready-for-Proposal (RFP) sites with high-impact demos in Angular 9 (SEAT and Orange).",
-  "work.1.highlights.6": "Built a design system with Storybook and Stencil.",
-  "work.1.highlights.7":
+  "work.2.highlights.6": "Built a design system with Storybook and Stencil.",
+  "work.2.highlights.7":
     "Proof of concept: exporting Figma design tokens into a design system.",
 
-  "work.2.position": "Junior Engineer",
-  "work.2.highlights.0":
+  "work.3.position": "Junior Engineer",
+  "work.3.highlights.0":
     "Built reusable web components with Angular 8 (Allianz).",
-  "work.2.highlights.1":
+  "work.3.highlights.1":
     "Researched and built proof-of-concept demos for the Phygital department.",
-  "work.2.highlights.2":
+  "work.3.highlights.2":
     "Developed VR training apps with Unity for USIX 2.0 in the industrial sector.",
-  "work.2.highlights.3":
+  "work.3.highlights.3":
     "Built the Casa SEAT retail car configurator with Adobe Experience Manager (SEAT: CODE).",
 
-  "work.3.position": "Lecturer",
-  "work.3.summary":
+  "work.4.position": "Lecturer",
+  "work.4.summary":
     "Taught Introduction to Unreal Engine in the Master's in Advanced Video Game Development at La Salle Campus Barcelona.",
 
-  "work.4.position": "Internship",
-  "work.4.summary":
+  "work.5.position": "Internship",
+  "work.5.summary":
     "Built a VR app (PhygitApp) showcasing phygital experiences in banking and customer service.",
 
-  "work.5.position": "Multimedia Programmer",
-  "work.5.summary":
+  "work.6.position": "Multimedia Programmer",
+  "work.6.summary":
     "Simulated HUD and digital cockpit screens for a new SEAT vehicle.",
 
-  "work.6.position": "IT Helpdesk",
-  "work.6.highlights.0": "Resolved IT issues at Wanup offices.",
-  "work.6.highlights.1":
+  "work.7.position": "IT Helpdesk",
+  "work.7.highlights.0": "Resolved IT issues at Wanup offices.",
+  "work.7.highlights.1":
     "Wrote documentation for the Systems and Helpdesk team.",
-  "work.6.highlights.2": "Managed office hardware inventory and supplies.",
+  "work.7.highlights.2": "Managed office hardware inventory and supplies.",
 
-  "work.7.position": "Internship",
-  "work.7.highlights.0": "Created new learning exercises for students.",
-  "work.7.highlights.1": "Assisted with teaching Animation 1.",
-  "work.7.highlights.2":
+  "work.8.position": "Internship",
+  "work.8.highlights.0": "Created new learning exercises for students.",
+  "work.8.highlights.1": "Assisted with teaching Animation 1.",
+  "work.8.highlights.2":
     "Supported open-day events with lab tours, Q&A, and information for prospective students.",
-  "work.7.highlights.3": "Managed lab equipment and logistics.",
+  "work.8.highlights.3": "Managed lab equipment and logistics.",
 
   // ── Projects ───────────────────────────────────────────────────────────────
   "projects.0.description":

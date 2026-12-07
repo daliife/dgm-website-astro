@@ -150,76 +150,78 @@ export const ES: Record<I18nKey, string> = {
     "Además del frontend, trabajo con Unity en proyectos interactivos y sé modelar en 3D. Esa mirada más amplia ayuda cuando un producto mezcla disciplinas.",
 
   // ── Work experience ───────────────────────────────────────────────────────
-  "work.0.position": "Lead Engineer",
+  "work.0.position": "Expert Engineer",
   "work.0.highlights.0":
     "Nuevo producto Role-Play que integra SCAI (WebSockets) y AI Factory (modelos de lenguaje para puntuar).",
-  "work.0.highlights.1":
+
+  "work.1.position": "Lead Engineer",
+  "work.1.highlights.0":
     "Componentes y widgets para Syntphony Learning Tech (PHP, Moodle, HTML, JavaScript).",
-  "work.0.highlights.2":
+  "work.1.highlights.1":
     "Funcionalidades en el portal de administración de Syntphony Immersive Experiences, con inicio de sesión por OTP.",
-  "work.0.highlights.3":
+  "work.1.highlights.2":
     "Versión web de Syntphony Immersive Experiences con WebGL y Unity.",
-  "work.0.highlights.4":
+  "work.1.highlights.3":
     "Documentación de Syntphony Immersive Experiences (Nextra, MD/MDX).",
-  "work.0.highlights.5":
+  "work.1.highlights.4":
     "Migración del design system del portal Syntphony Immersive Experiences.",
-  "work.0.highlights.6":
+  "work.1.highlights.5":
     "Mantenimiento y optimización de los pipelines CI/CD de frontend: tests E2E, tests unitarios y tiempo de compilación.",
 
-  "work.1.position": "Engineer",
-  "work.1.highlights.0":
+  "work.2.position": "Engineer",
+  "work.2.highlights.0":
     "Nuevas funcionalidades para la app móvil eCliente de Allianz.",
-  "work.1.highlights.1":
+  "work.2.highlights.1":
     "Curso de fundamentos de Angular para los equipos de Allianz.",
-  "work.1.highlights.2":
+  "work.2.highlights.2":
     "Flujos de seguros XL con Angular 12, corrección de errores y refactorización de componentes (MAPFRE).",
-  "work.1.highlights.3":
+  "work.2.highlights.3":
     "Migración de estilos y funcionalidades del portal Servihabitat con Liferay (CaixaBank).",
-  "work.1.highlights.4":
+  "work.2.highlights.4":
     "Widget de calendario como portlet Liferay (Educaixa/CaixaBank).",
-  "work.1.highlights.5":
+  "work.2.highlights.5":
     "Aplicaciones para propuestas comerciales (RFP), con demos potentes en Angular 9 (SEAT y Orange).",
-  "work.1.highlights.6": "Design system con Storybook y Stencil.",
-  "work.1.highlights.7":
+  "work.2.highlights.6": "Design system con Storybook y Stencil.",
+  "work.2.highlights.7":
     "Prueba de concepto: exportación de design tokens de Figma a un design system.",
 
-  "work.2.position": "Junior Engineer",
-  "work.2.highlights.0":
+  "work.3.position": "Junior Engineer",
+  "work.3.highlights.0":
     "Componentes web reutilizables con Angular 8 (Allianz).",
-  "work.2.highlights.1":
+  "work.3.highlights.1":
     "Investigación y pruebas de concepto para el departamento Phygital.",
-  "work.2.highlights.2":
+  "work.3.highlights.2":
     "Aplicaciones de formación en RV con Unity para el proyecto USIX 2.0 en el sector industrial.",
-  "work.2.highlights.3":
+  "work.3.highlights.3":
     "Configurador de coches Casa SEAT con Adobe Experience Manager (SEAT: CODE).",
 
-  "work.3.position": "Docente",
-  "work.3.summary":
+  "work.4.position": "Docente",
+  "work.4.summary":
     "Docencia de Introducción a Unreal Engine en el Máster en Desarrollo Avanzado de Videojuegos de La Salle Campus Barcelona.",
 
-  "work.4.position": "Prácticas",
-  "work.4.summary":
+  "work.5.position": "Prácticas",
+  "work.5.summary":
     "App de RV (PhygitApp) para mostrar experiencias phygital en banca y atención al cliente.",
 
-  "work.5.position": "Programador Multimedia",
-  "work.5.summary":
+  "work.6.position": "Programador Multimedia",
+  "work.6.summary":
     "Simulación del HUD y las pantallas de la cabina digital de un vehículo nuevo de SEAT.",
 
-  "work.6.position": "IT Helpdesk",
-  "work.6.highlights.0":
+  "work.7.position": "IT Helpdesk",
+  "work.7.highlights.0":
     "Resolución de incidencias informáticas en las oficinas de Wanup.",
-  "work.6.highlights.1":
+  "work.7.highlights.1":
     "Documentación para los equipos de Sistemas y Helpdesk.",
-  "work.6.highlights.2":
+  "work.7.highlights.2":
     "Gestión del inventario y los suministros de hardware de oficina.",
 
-  "work.7.position": "Prácticas",
-  "work.7.highlights.0":
+  "work.8.position": "Prácticas",
+  "work.8.highlights.0":
     "Nuevos ejercicios de aprendizaje para los estudiantes.",
-  "work.7.highlights.1": "Apoyo a la docencia de la asignatura de Animación 1.",
-  "work.7.highlights.2":
+  "work.8.highlights.1": "Apoyo a la docencia de la asignatura de Animación 1.",
+  "work.8.highlights.2":
     "Apoyo en las jornadas de puertas abiertas: visitas a los laboratorios, preguntas e información para futuros estudiantes.",
-  "work.7.highlights.3":
+  "work.8.highlights.3":
     "Gestión del material y la logística de los laboratorios.",
 
   // ── Projects ──────────────────────────────────────────────────────────────

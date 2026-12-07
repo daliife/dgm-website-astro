@@ -33,12 +33,22 @@
   "work": [
     {
       "company": "NTT Data",
+      "position": "Expert Engineer",
+      "url": "https://nttdata.com/",
+      "icon": "code",
+      "startDate": "2026-09-01",
+      "highlights": [
+        "Built a new Role-Play product integrating SCAI (WebSockets) and AI Factory (LLMs for scoring)."
+      ]
+    },
+    {
+      "company": "NTT Data",
       "position": "Lead Engineer",
       "url": "https://nttdata.com/",
       "icon": "code",
       "startDate": "2023-03-01",
+      "endDate": "2026-08-01",
       "highlights": [
-        "Built a new Role-Play product integrating SCAI (WebSockets) and AI Factory (LLMs for scoring).",
         "Created components and widgets for Syntphony Learning Tech (PHP, Moodle, HTML, JavaScript).",
         "Shipped features for the Syntphony Immersive Experiences admin portal, including OTP login.",
         "Developed the web version of Syntphony Immersive Experiences with WebGL and Unity.",
