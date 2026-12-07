@@ -70,6 +70,8 @@ export const EN = {
   "ui.about.stats.projects": "Projects",
   "ui.about.stats.technologies": "Technologies",
   "ui.about.experience": "Experience", // print-only
+  "ui.experience.expand": "More",
+  "ui.experience.collapse": "Less",
 
   // ── Cookie consent ─────────────────────────────────────────────────────────
   "ui.cookies.message":

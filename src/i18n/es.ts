@@ -73,6 +73,8 @@ export const ES: Record<I18nKey, string> = {
   "ui.about.stats.projects": "Proyectos",
   "ui.about.stats.technologies": "Tecnologías",
   "ui.about.experience": "Experiencia", // print-only
+  "ui.experience.expand": "Más",
+  "ui.experience.collapse": "Menos",
 
   // ── Cookie consent ──────────────────────────────────────────────────────────
   "ui.cookies.message":

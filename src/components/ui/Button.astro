@@ -10,7 +10,10 @@ interface Props {
   className?: string;
   disabled?: boolean;
   id?: string;
+  type?: "button" | "submit" | "reset";
   "aria-label"?: string;
+  "aria-expanded"?: "true" | "false";
+  "aria-controls"?: string;
 }
 
 const {
@@ -22,7 +25,10 @@ const {
   className = "",
   disabled = false,
   id,
+  type,
   "aria-label": ariaLabel,
+  "aria-expanded": ariaExpanded,
+  "aria-controls": ariaControls,
 } = Astro.props;
 
 const baseClasses =
@@ -53,7 +59,13 @@ if (ariaLabel) commonAttrs["aria-label"] = ariaLabel;
 
 const tagProps = isLink
   ? { href, target, rel, ...commonAttrs }
-  : { disabled, ...commonAttrs };
+  : {
+      type,
+      disabled,
+      "aria-expanded": ariaExpanded,
+      "aria-controls": ariaControls,
+      ...commonAttrs,
+    };
 ---
 
 <Tag class={buttonClasses} {...tagProps}>
