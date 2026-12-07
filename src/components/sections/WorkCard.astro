@@ -74,36 +74,48 @@ const panelId = `work-details-${jobIndex ?? "notes"}`;
             type="button"
             variant="simple"
             size="none"
-            className="work-details-toggle group gap-1.5 text-xs uppercase tracking-widest text-text-muted transition-colors duration-fast ease-out-expo hover:text-text-primary print:hidden"
+            className="work-details-toggle group -ml-1 min-h-8 gap-1.5 rounded-sm px-1 text-sm text-text-secondary transition-colors duration-fast ease-out-expo hover:text-text-primary print:hidden"
             aria-expanded="false"
             aria-controls={panelId}
           >
-            <span
-              class="group-aria-expanded:hidden"
-              data-i18n="ui.experience.expand"
-            >
-              {t("ui.experience.expand")}
+            <span class="inline-flex items-center gap-1.5">
+              <svg
+                class="h-3.5 w-3.5 shrink-0 group-aria-expanded:rotate-90 motion-safe:transition-transform motion-safe:duration-base motion-safe:ease-out-expo"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 6l6 6-6 6"
+                />
+              </svg>
+              <span
+                class="group-aria-expanded:hidden"
+                data-i18n="ui.experience.expand"
+              >
+                {t("ui.experience.expand")}
+              </span>
+              <span
+                class="hidden group-aria-expanded:inline"
+                data-i18n="ui.experience.collapse"
+              >
+                {t("ui.experience.collapse")}
+              </span>
             </span>
             <span
-              class="hidden group-aria-expanded:inline"
-              data-i18n="ui.experience.collapse"
+              class="sr-only"
+              data-details-position
+              data-i18n={`work.${jobIndex}.position`}
             >
-              {t("ui.experience.collapse")}
+              {t(`work.${jobIndex}.position` as I18nKey, job.position)}
             </span>
-            <svg
-              class="h-3 w-3 group-aria-expanded:rotate-90 motion-safe:transition-transform motion-safe:duration-base motion-safe:ease-out-expo"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              aria-hidden="true"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M9 6l6 6-6 6"
-              />
-            </svg>
+            <span class="sr-only" data-details-company>
+              {job.company}
+            </span>
           </Button>
           <ul
             id={panelId}
@@ -136,11 +148,45 @@ const panelId = `work-details-${jobIndex ?? "notes"}`;
   document.addEventListener("astro:page-load", () => {
     const { signal } = pageScopedController();
 
+    const labelFor = (button: HTMLButtonElement) => {
+      const open = button.getAttribute("aria-expanded") === "true";
+      const action =
+        button
+          .querySelector(
+            open
+              ? "[data-i18n='ui.experience.collapse']"
+              : "[data-i18n='ui.experience.expand']",
+          )
+          ?.textContent?.trim() ?? "";
+      const position =
+        button.querySelector("[data-details-position]")?.textContent?.trim() ??
+        "";
+      const company =
+        button.querySelector("[data-details-company]")?.textContent?.trim() ??
+        "";
+      const context = [position, company].filter(Boolean).join(", ");
+      if (!action) return;
+      button.setAttribute(
+        "aria-label",
+        context ? `${action}, ${context}` : action,
+      );
+    };
+
     document.querySelectorAll(".work-details-toggle").forEach((button) => {
       if (!(button instanceof HTMLButtonElement)) return;
       const panelId = button.getAttribute("aria-controls");
       const panel = panelId ? document.getElementById(panelId) : null;
       if (!panel) return;
+
+      const syncLabel = () => labelFor(button);
+      syncLabel();
+      const labels = new MutationObserver(syncLabel);
+      labels.observe(button, {
+        subtree: true,
+        characterData: true,
+        childList: true,
+      });
+      signal.addEventListener("abort", () => labels.disconnect());
 
       button.addEventListener(
         "click",
@@ -148,6 +194,7 @@ const panelId = `work-details-${jobIndex ?? "notes"}`;
           const open = button.getAttribute("aria-expanded") !== "true";
           button.setAttribute("aria-expanded", String(open));
           panel.classList.toggle("hidden", !open);
+          syncLabel();
         },
         { signal },
       );

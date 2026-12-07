@@ -95,6 +95,8 @@ describe("WorkCard", () => {
     expect(html).toContain('id="work-details-2"');
     expect(html).toContain("hidden");
     expect(html).toContain('data-i18n="ui.experience.expand"');
+    expect(html).toContain("Mostrar els detalls");
+    expect(html).toContain("Amagar els detalls");
   });
 
   it("renders list with summary only when highlights are empty", async () => {
