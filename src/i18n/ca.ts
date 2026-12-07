@@ -145,11 +145,11 @@ export const CA: Record<I18nKey, string> = {
   "basics.label": "Desenvolupador Frontend",
   "basics.location": "Barcelona · Catalunya",
   "basics.summary.0":
-    "Desenvolupador frontend. Faig interfícies netes i cuidades, dels components que es reutilitzen als detalls que es noten. M'importa que funcionin bé i que agradi fer-les servir.",
+    "Sóc desenvolupador frontend i faig interfícies netes i ben pensades: des dels components reutilitzables fins als detalls que l'usuari nota. M'importa que l'experiència funcioni bé i que sigui agradable de fer servir.",
   "basics.summary.1":
-    "M'adapto de pressa i mantinc la curiositat: segueixo les novetats del sector, les eines noves i com la IA està canviant la manera de programar.",
+    "M'adapto de pressa i no perdo la curiositat: segueixo les tendències del sector, les eines noves i com la IA està canviant la manera de programar.",
   "basics.summary.2":
-    "A més del frontend, treballo amb Unity en projectes interactius i sé modelar en 3D. Aquesta mirada més àmplia ajuda quan un producte barreja disciplines.",
+    "A més del frontend, treballo amb Unity en projectes interactius i modelo en 3D. Aquest bagatge m'ajuda quan un producte barreja disciplines.",
 
   // ── Work experience ───────────────────────────────────────────────────────
   "work.0.position": "Expert Engineer",
