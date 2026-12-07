@@ -232,53 +232,39 @@ export const CA: Record<I18nKey, string> = {
   "projects.2.longDescription":
     "Web de màrqueting per a Estudi Seitai, un estudi de moviment Seitai i katsugen a Catalunya. Lloc estàtic i ràpid amb Astro, TypeScript i Tailwind. Explica la pràctica, els espais i el contacte en català, amb un to tranquil que encaixa amb la marca.",
   "projects.3.description":
-    "App estàtica pensada per al mòbil per trobar objectes de casa amb espais marcats amb QR",
+    "Pila 3D de fotogrames de vídeo que es pot orbitar per veure els rastres de moviment",
   "projects.3.longDescription":
-    "App web estàtica, pensada per al mòbil, per trobar on tens guardades les coses de casa. Enganxes un QR als armaris i les calaixeres, l'escanejes i cerques per paraula, amb una cerca aproximada que es fa al navegador. Feta amb Next.js, TypeScript i Tailwind CSS, amb l'inventari en català i la interfície en català, castellà i anglès. Publicada com a PWA estàtica a GitHub Pages.",
+    "Demo didàctica en WebGL que agafa un clip curt, en mostra 72 fotogrames i els apila a l'espai, de manera que el temps queda al costat de l'amplada i l'alçada. El pla brillant és el fotograma actual; els plans més tènues i el control de separació obren el volum fins que els camins dels píxels es llegeixen com a rastres de moviment. Feta amb Vite, TypeScript, Three.js i GLSL a mida, amb tres clips de mostra i controls per orbitar, avançar, reproduir i reiniciar la vista.",
   "projects.4.description":
-    "App de lectura ràpida amb la tècnica Spritz, feta a partir d'especificacions",
-  "projects.4.longDescription":
-    "App de lectura ràpida al navegador amb la tècnica Spritz (RSVP): les paraules surten d'una en una al voltant d'un punt fix, per llegir més de pressa sense moure els ulls. Feta amb React, Vite, TypeScript i Tailwind a partir d'especificacions, amb canvi d'idioma i velocitat ajustable.",
-  "projects.5.description":
     "Pàgina interactiva amb tres minijocs en Canvas (SEAT)",
-  "projects.5.longDescription":
+  "projects.4.longDescription":
     "Proposta interactiva per a SEAT amb Angular i Canvas. Qui la visita recorre la marca amb tres minijocs, en comptes d'una presentació estàtica.",
-  "projects.6.description":
+  "projects.5.description":
     "Pàgina interactiva amb una cronologia de marca (SEAT)",
-  "projects.6.longDescription":
+  "projects.5.longDescription":
     "Cronologia de marca per a SEAT per recórrer cotxes icònics i moments de la història. La interfície, en Angular i TypeScript, explica la línia del temps pas a pas, no com un arxiu quiet.",
-  "projects.7.description":
+  "projects.6.description":
     "Pàgina promocional amb un minijoc de cartes (Orange)",
-  "projects.7.longDescription":
+  "projects.6.longDescription":
     "Pàgina promocional per a Orange amb un minijoc de cartes. Feta amb Angular, TypeScript i animacions Lottie, converteix una proposta comercial en una història interactiva sobre serveis pensats per a qui els fa servir.",
-  "projects.8.description":
+  "projects.7.description":
     "App de recomanació de TV per a Samsung Smart TV (Tizen Studio)",
-  "projects.8.longDescription":
+  "projects.7.longDescription":
     "Recomanador pensat per a Samsung Smart TV (Tizen). La interfície, en JavaScript i còmoda amb el comandament, serveix per triar pel·lícules i sèries des del sofà.",
-  "projects.9.description":
+  "projects.8.description":
     "Prototip de videojoc desenvolupat amb Unreal Engine 4",
-  "projects.9.longDescription":
+  "projects.8.longDescription":
     "Prototip acadèmic de curses amb Unreal Engine 4 i la lògica de joc en C++. Treballa com se sent el vehicle, el ritme del circuit i el HUD en un canyó de ciència-ficció. És una mostra jugable, no un joc comercial acabat.",
-  "projects.10.description": "Joc de paraules inspirat en el Paraulògic",
-  "projects.10.longDescription":
-    "Minijoc de paraules al navegador inspirat en el Paraulògic. Es formen paraules en català a partir d'un hexàgon de lletres, amb opció de barrejar, esborrar i puntuar. Fet amb HTML, CSS i JavaScript.",
-  "projects.11.description": "Versió anterior del portfoli, feta amb Angular",
-  "projects.11.longDescription":
-    "Primer portfoli personal que va durar, fet amb Angular, TypeScript i SCSS. Hi va quedar fixada la marca DGM i la manera d'explicar els projectes, després refinada al web actual en Astro.",
-  "projects.12.description": "Minijoc senzill de minigolf fet amb Unity",
-  "projects.12.longDescription":
+  "projects.9.description": "Minijoc senzill de minigolf fet amb Unity",
+  "projects.9.longDescription":
     "Minijoc senzill de minigolf fet amb Unity, C# i HLSL. Nivells curts, tirs arrossegant el ratolí i un estil low-poly alegre. Publicat a itch.io per fer una partida ràpida.",
-  "projects.13.description":
-    "Web per descobrir famílies d'instruments, desenvolupada amb Angular",
-  "projects.13.longDescription":
-    "Catàleg en català per explorar famílies d'instruments. El frontend, en Angular, mostra fitxes que s'obren amb la descripció, els enllaços i els mitjans.",
-  "projects.14.description":
+  "projects.10.description":
     "Graella filtrable d'elements amb Isotope (Endesa)",
-  "projects.14.longDescription":
+  "projects.10.longDescription":
     "Graella filtrable per a Endesa amb Isotope, jQuery i Handlebars. Es poden ordenar i explorar valors marcats per colors en un tauler pensat per ensenyar-lo al client.",
-  "projects.15.description":
+  "projects.11.description":
     "Efectes de postprocessat en temps real amb fragment shaders i ImGui",
-  "projects.15.longDescription":
+  "projects.11.longDescription":
     "Laboratori d'efectes d'imatge en temps real amb C++ i GLSL, i controls amb ImGui. S'hi poden activar correcció de color, posterització, dithering i pixelat sobre una escena 3D per veure com s'encadenen.",
   "projects.0.highlights.0":
     "Consola LCARS TNG a pantalla completa per al temps de Cabacés",
@@ -298,61 +284,44 @@ export const CA: Record<I18nKey, string> = {
     "Lloc estàtic fet amb Astro, TypeScript i Tailwind CSS",
   "projects.2.highlights.2": "En producció a estudiseitai.cat",
   "projects.3.highlights.0":
-    "App estàtica, pensada per al mòbil, per trobar objectes de casa",
+    "Clip curt apilat en 3D perquè el temps sigui un eix espacial",
   "projects.3.highlights.1":
-    "Codis QR als espais i cerca aproximada al navegador",
-  "projects.3.highlights.2": "Next.js + TypeScript, desplegada a GitHub Pages",
+    "Orbita, avança i reprodueix per llegir els rastres de moviment",
+  "projects.3.highlights.2": "Vite + TypeScript + Three.js amb GLSL a mida",
   "projects.4.highlights.0":
-    "App web de lectura ràpida basada en la tècnica Spritz (RSVP)",
-  "projects.4.highlights.1": "Feta a partir d'especificacions",
-  "projects.4.highlights.2": "React + Vite + TypeScript + Tailwind CSS",
-  "projects.5.highlights.0":
     "Pàgina interactiva de proposta amb tres minijocs en Canvas per a SEAT",
-  "projects.5.highlights.1": "Frontend amb Angular i TypeScript",
-  "projects.5.highlights.2": "Demo per ensenyar una proposta al client",
-  "projects.6.highlights.0": "Cronologia interactiva de marca per a SEAT",
-  "projects.6.highlights.1": "Interfície amb Angular i TypeScript",
-  "projects.6.highlights.2":
+  "projects.4.highlights.1": "Frontend amb Angular i TypeScript",
+  "projects.4.highlights.2": "Demo per ensenyar una proposta al client",
+  "projects.5.highlights.0": "Cronologia interactiva de marca per a SEAT",
+  "projects.5.highlights.1": "Interfície amb Angular i TypeScript",
+  "projects.5.highlights.2":
     "Navegació narrativa de moments històrics de la marca",
-  "projects.7.highlights.0":
+  "projects.6.highlights.0":
     "Pàgina promocional amb un minijoc de cartes per a Orange",
-  "projects.7.highlights.1": "Angular i TypeScript amb animacions Lottie",
-  "projects.7.highlights.2": "Demo per ensenyar una proposta al client",
-  "projects.8.highlights.0":
+  "projects.6.highlights.1": "Angular i TypeScript amb animacions Lottie",
+  "projects.6.highlights.2": "Demo per ensenyar una proposta al client",
+  "projects.7.highlights.0":
     "App de recomanació de TV per a Samsung Smart TV (Tizen)",
-  "projects.8.highlights.1": "Feta amb JavaScript, HTML i CSS",
-  "projects.8.highlights.2":
+  "projects.7.highlights.1": "Feta amb JavaScript, HTML i CSS",
+  "projects.7.highlights.2":
     "Projecte acadèmic pensat per veure'l des del sofà",
-  "projects.9.highlights.0":
+  "projects.8.highlights.0":
     "Prototip de videojoc de curses amb Unreal Engine 4",
-  "projects.9.highlights.1": "Mecàniques de joc i sistemes en C++",
-  "projects.9.highlights.2":
+  "projects.8.highlights.1": "Mecàniques de joc i sistemes en C++",
+  "projects.8.highlights.2":
     "Prototip acadèmic per provar com se sent el cotxe i el ritme del circuit",
-  "projects.10.highlights.0": "Joc de paraules inspirat en el Paraulògic",
-  "projects.10.highlights.1":
-    "Implementació lleugera amb HTML, CSS i JavaScript",
-  "projects.10.highlights.2": "Minijoc jugable al navegador",
-  "projects.11.highlights.0":
-    "Versió anterior del portfoli personal, feta amb Angular",
-  "projects.11.highlights.1":
-    "Arquitectura de components amb TypeScript i SCSS",
-  "projects.11.highlights.2": "Substituïda per l'actual lloc en Astro",
-  "projects.12.highlights.0": "Minijoc senzill de minigolf amb Unity",
-  "projects.12.highlights.1": "Gameplay i shaders amb C# i HLSL",
-  "projects.12.highlights.2": "Publicat a itch.io",
-  "projects.13.highlights.0": "Catàleg navegable de famílies d'instruments",
-  "projects.13.highlights.1": "Frontend amb Angular i TypeScript",
-  "projects.13.highlights.2":
-    "Interfície per explorar les famílies d'instruments",
-  "projects.14.highlights.0":
+  "projects.9.highlights.0": "Minijoc senzill de minigolf amb Unity",
+  "projects.9.highlights.1": "Gameplay i shaders amb C# i HLSL",
+  "projects.9.highlights.2": "Publicat a itch.io",
+  "projects.10.highlights.0":
     "Graella filtrable de productes/elements per a Endesa",
-  "projects.14.highlights.1": "Layout amb Isotope, jQuery i Handlebars",
-  "projects.14.highlights.2":
+  "projects.10.highlights.1": "Layout amb Isotope, jQuery i Handlebars",
+  "projects.10.highlights.2":
     "Encarregat pel client, pensat per navegar i filtrar",
-  "projects.15.highlights.0":
+  "projects.11.highlights.0":
     "Efectes de postprocessat en temps real amb fragment shaders",
-  "projects.15.highlights.1": "C++ i GLSL amb controls ImGui",
-  "projects.15.highlights.2":
+  "projects.11.highlights.1": "C++ i GLSL amb controls ImGui",
+  "projects.11.highlights.2":
     "Estudi acadèmic de com s'encadenen els efectes d'imatge",
 
   // ── Education ─────────────────────────────────────────────────────────────
