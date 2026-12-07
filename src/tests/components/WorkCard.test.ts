@@ -84,6 +84,21 @@ describe("WorkCard", () => {
     expect(html).toContain("Led design system migration");
   });
 
+  it("starts with the notes collapsed", async () => {
+    const container = await AstroContainer.create();
+    const html = await container.renderToString(WorkCard, {
+      props: { job: baseJob, jobIndex: 2 },
+    });
+
+    expect(html).toContain('aria-expanded="false"');
+    expect(html).toContain('aria-controls="work-details-2"');
+    expect(html).toContain('id="work-details-2"');
+    expect(html).toContain("hidden");
+    expect(html).toContain('data-i18n="ui.experience.expand"');
+    expect(html).toContain("Mostrar els detalls");
+    expect(html).toContain("Amagar els detalls");
+  });
+
   it("renders list with summary only when highlights are empty", async () => {
     const container = await AstroContainer.create();
     const html = await container.renderToString(WorkCard, {

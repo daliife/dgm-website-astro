@@ -70,6 +70,8 @@ export const EN = {
   "ui.about.stats.projects": "Projects",
   "ui.about.stats.technologies": "Technologies",
   "ui.about.experience": "Experience", // print-only
+  "ui.experience.expand": "Show details",
+  "ui.experience.collapse": "Hide details",
 
   // ── Cookie consent ─────────────────────────────────────────────────────────
   "ui.cookies.message":
@@ -146,73 +148,75 @@ export const EN = {
     "Alongside frontend work, I use Unity on interactive projects and bring 3D modeling skills — a wider perspective that helps on cross-disciplinary digital products.",
 
   // ── Work experience ────────────────────────────────────────────────────────
-  "work.0.position": "Lead Engineer",
+  "work.0.position": "Expert Engineer",
   "work.0.highlights.0":
     "Built a new Role-Play product integrating SCAI (WebSockets) and AI Factory (LLMs for scoring).",
-  "work.0.highlights.1":
+
+  "work.1.position": "Lead Engineer",
+  "work.1.highlights.0":
     "Created components and widgets for Syntphony Learning Tech (PHP, Moodle, HTML, JavaScript).",
-  "work.0.highlights.2":
+  "work.1.highlights.1":
     "Shipped features for the Syntphony Immersive Experiences admin portal, including OTP login.",
-  "work.0.highlights.3":
+  "work.1.highlights.2":
     "Developed the web version of Syntphony Immersive Experiences with WebGL and Unity.",
-  "work.0.highlights.4":
+  "work.1.highlights.3":
     "Maintained Syntphony Immersive Experiences documentation (Nextra, MD/MDX).",
-  "work.0.highlights.5":
+  "work.1.highlights.4":
     "Migrated the design system for the Syntphony Immersive Experiences portal.",
-  "work.0.highlights.6":
+  "work.1.highlights.5":
     "Maintained and optimized frontend CI/CD pipelines: E2E tests, unit tests, and build performance.",
 
-  "work.1.position": "Engineer",
-  "work.1.highlights.0":
+  "work.2.position": "Engineer",
+  "work.2.highlights.0":
     "Built new features for the Allianz eCliente mobile app.",
-  "work.1.highlights.1":
+  "work.2.highlights.1":
     "Delivered an Angular fundamentals course for Allianz teams.",
-  "work.1.highlights.2":
+  "work.2.highlights.2":
     "Implemented XL insurance flows in Angular 12, fixing bugs and refactoring components (MAPFRE).",
-  "work.1.highlights.3":
+  "work.2.highlights.3":
     "Migrated styles and features for the Servihabitat portal on Liferay (CaixaBank).",
-  "work.1.highlights.4":
+  "work.2.highlights.4":
     "Built a calendar widget as a Liferay portlet (Educaixa/CaixaBank).",
-  "work.1.highlights.5":
+  "work.2.highlights.5":
     "Created SPAs for Ready-for-Proposal (RFP) sites with high-impact demos in Angular 9 (SEAT and Orange).",
-  "work.1.highlights.6": "Built a design system with Storybook and Stencil.",
-  "work.1.highlights.7":
+  "work.2.highlights.6": "Built a design system with Storybook and Stencil.",
+  "work.2.highlights.7":
     "Proof of concept: exporting Figma design tokens into a design system.",
 
-  "work.2.position": "Junior Engineer",
-  "work.2.highlights.0":
+  "work.3.position": "Junior Engineer",
+  "work.3.highlights.0":
     "Built reusable web components with Angular 8 (Allianz).",
-  "work.2.highlights.1":
+  "work.3.highlights.1":
     "Researched and built proof-of-concept demos for the Phygital department.",
-  "work.2.highlights.2":
+  "work.3.highlights.2":
     "Developed VR training apps with Unity for USIX 2.0 in the industrial sector.",
-  "work.2.highlights.3":
+  "work.3.highlights.3":
     "Built the Casa SEAT retail car configurator with Adobe Experience Manager (SEAT: CODE).",
 
-  "work.3.position": "Lecturer",
-  "work.3.summary":
+  "work.4.position": "Lecturer",
+  "work.4.summary":
     "Taught Introduction to Unreal Engine in the Master's in Advanced Video Game Development at La Salle Campus Barcelona.",
 
-  "work.4.position": "Internship",
-  "work.4.summary":
+  "work.5.position": "Internship",
+  "work.5.summary":
     "Built a VR app (PhygitApp) showcasing phygital experiences in banking and customer service.",
 
-  "work.5.position": "Multimedia Programmer",
-  "work.5.summary":
+  "work.6.position": "Multimedia Programmer",
+  "work.6.summary":
     "Simulated HUD and digital cockpit screens for a new SEAT vehicle.",
 
-  "work.6.position": "IT Helpdesk",
-  "work.6.highlights.0": "Resolved IT issues at Wanup offices.",
-  "work.6.highlights.1":
+  "work.7.position": "IT Helpdesk",
+  "work.7.highlights.0": "Resolved IT issues at Wanup offices.",
+  "work.7.highlights.1":
     "Wrote documentation for the Systems and Helpdesk team.",
-  "work.6.highlights.2": "Managed office hardware inventory and supplies.",
+  "work.7.highlights.2": "Managed office hardware inventory and supplies.",
 
-  "work.7.position": "Internship",
-  "work.7.highlights.0": "Created new learning exercises for students.",
-  "work.7.highlights.1": "Assisted with teaching Animation 1.",
-  "work.7.highlights.2":
+  "work.8.position": "Internship",
+  "work.8.highlights.0": "Created new learning exercises for students.",
+  "work.8.highlights.1": "Assisted with teaching Animation 1.",
+  "work.8.highlights.2":
     "Supported open-day events with lab tours, Q&A, and information for prospective students.",
-  "work.7.highlights.3": "Managed lab equipment and logistics.",
+  "work.8.highlights.3": "Managed lab equipment and logistics.",
 
   // ── Projects ───────────────────────────────────────────────────────────────
   "projects.0.description":
@@ -227,51 +231,37 @@ export const EN = {
   "projects.2.longDescription":
     "Marketing website for Estudi Seitai, a Seitai and katsugen movement practice based in Catalonia. Built as a fast static Astro site with TypeScript and Tailwind, it presents the practice, studios, and contact paths in Catalan with a calm, editorial layout suited to the brand.",
   "projects.3.description":
-    "Mobile-first static app to find household items with QR-tagged storage",
+    "3D stack of video frames you can orbit to see motion trails",
   "projects.3.longDescription":
-    "Mobile-first static web app for finding where household items are stored. Tag cupboards and drawers with QR codes, then scan and search by keyword with client-side fuzzy matching. Built with Next.js, TypeScript and Tailwind CSS, with Catalan inventory data and a Catalan, Spanish and English UI, deployed as a static PWA on GitHub Pages.",
+    "Didactic WebGL demo that samples a short clip into 72 frames and stacks them in space, so time sits beside width and height. The bright sheet is the current frame; fainter planes and a gap control spread the volume until pixel paths read as motion trails. Built with Vite, TypeScript, Three.js and custom GLSL, with three sample clips and orbit, scrub, play and reset controls.",
   "projects.4.description":
-    "Speed-reading web app using the Spritz technique (spec-driven development)",
-  "projects.4.longDescription":
-    "Browser speed-reading app based on the Spritz RSVP technique: words appear one at a time around a fixed focal point so readers can raise WPM without eye scanning. Built with React, Vite, TypeScript and Tailwind using a spec-driven workflow, with language switching and adjustable reading speeds.",
-  "projects.5.description":
     "Interactive page with three Canvas minigames (SEAT)",
-  "projects.5.longDescription":
+  "projects.4.longDescription":
     "Interactive RFP experience for SEAT built with Angular and Canvas. Visitors explore a branded narrative through three minigames that showcase proposal ideas in a playful, client-facing format rather than a static slide deck.",
-  "projects.6.description":
+  "projects.5.description":
     "Interactive page with a brand chronology timeline (SEAT)",
-  "projects.6.longDescription":
+  "projects.5.longDescription":
     "Interactive brand chronology for SEAT that invites visitors to travel through iconic cars and historical moments. An Angular + TypeScript UI frames the timeline as a guided narrative rather than a static archive.",
-  "projects.7.description": "Landing page with a card minigame (Orange)",
-  "projects.7.longDescription":
+  "projects.6.description": "Landing page with a card minigame (Orange)",
+  "projects.6.longDescription":
     "Landing experience for Orange featuring a card-based minigame. Built with Angular, TypeScript and Lottie motion to turn an RFP pitch into an interactive story about user-centred services.",
-  "projects.8.description":
+  "projects.7.description":
     "TV recommendation app for Samsung Smart TV (Tizen Studio)",
-  "projects.8.longDescription":
+  "projects.7.longDescription":
     "TV-oriented recommendation experience aimed at Samsung Smart TV (Tizen). A remote-friendly JavaScript interface helps users browse curated movie and series collections designed for living-room viewing.",
-  "projects.9.description": "Video game prototype built with Unreal Engine 4",
-  "projects.9.longDescription":
+  "projects.8.description": "Video game prototype built with Unreal Engine 4",
+  "projects.8.longDescription":
     "Academic racing prototype in Unreal Engine 4 with C++ gameplay systems. Focuses on vehicle feel, track flow and HUD feedback in a sci-fi canyon setting — a vertical slice rather than a full commercial release.",
-  "projects.10.description": "Word game inspired by Paraulògic",
-  "projects.10.longDescription":
-    "Lightweight browser word game inspired by Paraulògic. Players form Catalan words from a hexagonal letter set with shuffle, delete and score tracking, built with plain HTML, CSS and JavaScript.",
-  "projects.11.description": "Previous portfolio version built with Angular",
-  "projects.11.longDescription":
-    "First long-lived personal portfolio, built with Angular, TypeScript and SCSS. It established the DGM brand system and project storytelling patterns later refined in the current Astro site.",
-  "projects.12.description":
+  "projects.9.description":
     "Minimal hypercasual minigolf game built with Unity",
-  "projects.12.longDescription":
+  "projects.9.longDescription":
     "Hypercasual minigolf game made in Unity with C# and HLSL. Minimal levels, click-and-drag shots and a bright low-poly look — published on itch.io as a short, approachable play session.",
-  "projects.13.description":
-    "Site to explore instrument families, built with Angular",
-  "projects.13.longDescription":
-    "Catalan catalogue for exploring musical instrument families. An Angular frontend presents instrument cards with expandable detail panels for descriptions, links and media.",
-  "projects.14.description": "Filterable element grid using Isotope (Endesa)",
-  "projects.14.longDescription":
+  "projects.10.description": "Filterable element grid using Isotope (Endesa)",
+  "projects.10.longDescription":
     "Filterable element grid delivered for Endesa using Isotope, jQuery and Handlebars. Visitors sort and browse colour-coded values in a dense interactive board built for client demos.",
-  "projects.15.description":
+  "projects.11.description":
     "Real-time post-processing effects with fragment shaders and ImGui",
-  "projects.15.longDescription":
+  "projects.11.longDescription":
     "Real-time post-processing playground in C++ and GLSL with ImGui controls. Toggles effects such as colour correction, posterize, dithering and pixelize on a 3D scene to study image-effect pipelines.",
   "projects.0.highlights.0":
     "Full-screen TNG LCARS console for live weather in Cabacés",
@@ -289,54 +279,42 @@ export const EN = {
   "projects.2.highlights.1":
     "Built as a static Astro site with TypeScript and Tailwind CSS",
   "projects.2.highlights.2": "Live production site at estudiseitai.cat",
-  "projects.3.highlights.0": "Mobile-first static app to find household items",
+  "projects.3.highlights.0":
+    "Short clip stacked in 3D so time is a spatial axis",
   "projects.3.highlights.1":
-    "QR codes for storage spaces and client-side fuzzy search",
-  "projects.3.highlights.2": "Next.js + TypeScript, deployed to GitHub Pages",
+    "Orbit, scrub and play to read pixel motion trails",
+  "projects.3.highlights.2": "Vite + TypeScript + Three.js with custom GLSL",
   "projects.4.highlights.0":
-    "Speed-reading web app based on the Spritz RSVP technique",
-  "projects.4.highlights.1": "Built with a spec-driven development workflow",
-  "projects.4.highlights.2": "React + Vite + TypeScript + Tailwind CSS",
-  "projects.5.highlights.0":
     "Interactive proposal page with three Canvas minigames for SEAT",
-  "projects.5.highlights.1": "Angular + TypeScript frontend",
-  "projects.5.highlights.2": "Client-facing demo for an RFP",
-  "projects.6.highlights.0": "Interactive brand chronology timeline for SEAT",
-  "projects.6.highlights.1": "Angular + TypeScript UI",
-  "projects.6.highlights.2": "Narrative browsing of historical brand moments",
-  "projects.7.highlights.0":
+  "projects.4.highlights.1": "Angular + TypeScript frontend",
+  "projects.4.highlights.2": "Client-facing demo for an RFP",
+  "projects.5.highlights.0": "Interactive brand chronology timeline for SEAT",
+  "projects.5.highlights.1": "Angular + TypeScript UI",
+  "projects.5.highlights.2": "Narrative browsing of historical brand moments",
+  "projects.6.highlights.0":
     "Landing experience with a card-based minigame for Orange",
-  "projects.7.highlights.1": "Angular + TypeScript with Lottie motion",
-  "projects.7.highlights.2": "Client-facing demo for an RFP",
-  "projects.8.highlights.0":
+  "projects.6.highlights.1": "Angular + TypeScript with Lottie motion",
+  "projects.6.highlights.2": "Client-facing demo for an RFP",
+  "projects.7.highlights.0":
     "TV recommendation app targeting Samsung Smart TV (Tizen)",
-  "projects.8.highlights.1": "Built with JavaScript, HTML and CSS",
-  "projects.8.highlights.2": "Academic project focused on living-room UX",
-  "projects.9.highlights.0": "Racing video game prototype in Unreal Engine 4",
-  "projects.9.highlights.1": "Gameplay and systems work in C++",
-  "projects.9.highlights.2":
+  "projects.7.highlights.1": "Built with JavaScript, HTML and CSS",
+  "projects.7.highlights.2": "Academic project focused on living-room UX",
+  "projects.8.highlights.0": "Racing video game prototype in Unreal Engine 4",
+  "projects.8.highlights.1": "Gameplay and systems work in C++",
+  "projects.8.highlights.2":
     "Academic prototype exploring vehicle feel and track flow",
-  "projects.10.highlights.0": "Word game inspired by Paraulògic",
-  "projects.10.highlights.1": "Lightweight HTML / CSS / JavaScript build",
-  "projects.10.highlights.2": "Playable browser minigame",
-  "projects.11.highlights.0": "Previous personal portfolio built with Angular",
-  "projects.11.highlights.1": "TypeScript + SCSS component architecture",
-  "projects.11.highlights.2": "Superseded by the current Astro site",
-  "projects.12.highlights.0": "Minimal hypercasual minigolf game in Unity",
-  "projects.12.highlights.1": "Gameplay and shaders with C# and HLSL",
-  "projects.12.highlights.2": "Published on itch.io",
-  "projects.13.highlights.0": "Browsable catalogue of instrument families",
-  "projects.13.highlights.1": "Angular + TypeScript frontend",
-  "projects.13.highlights.2": "Exploratory UI for musical instrument taxonomy",
-  "projects.14.highlights.0": "Filterable product/element grid for Endesa",
-  "projects.14.highlights.1":
+  "projects.9.highlights.0": "Minimal hypercasual minigolf game in Unity",
+  "projects.9.highlights.1": "Gameplay and shaders with C# and HLSL",
+  "projects.9.highlights.2": "Published on itch.io",
+  "projects.10.highlights.0": "Filterable product/element grid for Endesa",
+  "projects.10.highlights.1":
     "Isotope-powered layout with jQuery and Handlebars",
-  "projects.14.highlights.2":
+  "projects.10.highlights.2":
     "Client deliverable focused on browse and filter UX",
-  "projects.15.highlights.0":
+  "projects.11.highlights.0":
     "Real-time post-processing effects with fragment shaders",
-  "projects.15.highlights.1": "C++ + GLSL with ImGui controls",
-  "projects.15.highlights.2": "Academic exploration of image effects pipelines",
+  "projects.11.highlights.1": "C++ + GLSL with ImGui controls",
+  "projects.11.highlights.2": "Academic exploration of image effects pipelines",
 
   // ── Education ──────────────────────────────────────────────────────────────
   "education.0.studyType": "Master's Degree in Advanced Video Game Development",

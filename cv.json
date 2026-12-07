@@ -33,12 +33,22 @@
   "work": [
     {
       "company": "NTT Data",
+      "position": "Expert Engineer",
+      "url": "https://nttdata.com/",
+      "icon": "code",
+      "startDate": "2026-09-01",
+      "highlights": [
+        "Built a new Role-Play product integrating SCAI (WebSockets) and AI Factory (LLMs for scoring)."
+      ]
+    },
+    {
+      "company": "NTT Data",
       "position": "Lead Engineer",
       "url": "https://nttdata.com/",
       "icon": "code",
       "startDate": "2023-03-01",
+      "endDate": "2026-08-01",
       "highlights": [
-        "Built a new Role-Play product integrating SCAI (WebSockets) and AI Factory (LLMs for scoring).",
         "Created components and widgets for Syntphony Learning Tech (PHP, Moodle, HTML, JavaScript).",
         "Shipped features for the Syntphony Immersive Experiences admin portal, including OTP login.",
         "Developed the web version of Syntphony Immersive Experiences with WebGL and Unity.",
@@ -275,40 +285,22 @@
       "longDescription": "Marketing website for Estudi Seitai, a Seitai and katsugen movement practice based in Catalonia. Built as a fast static Astro site with TypeScript and Tailwind, it presents the practice, studios, and contact paths in Catalan with a calm, editorial layout suited to the brand."
     },
     {
-      "name": "Stashly",
-      "description": "Mobile-first static app to find household items with QR-tagged storage",
-      "url": "https://daliife.github.io/whereis-app/",
-      "image": "/projects/stashly.webp",
-      "technologies": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "name": "Pixel Time",
+      "description": "3D stack of video frames you can orbit to see motion trails",
+      "url": "https://daliife.github.io/time-dimension-visualiser/",
+      "image": "/projects/pixel-time.webp",
+      "technologies": ["Vite", "TypeScript", "Three.js", "GLSL"],
       "category": "personal",
-      "startDate": "2026-06-15",
-      "endDate": "2026-06-21",
-      "imageSource": "assets/project-shots/stashly.jpg",
-      "githubUrl": "https://github.com/daliife/whereis-app",
+      "startDate": "2026-09-23",
+      "endDate": "2026-10-10",
+      "imageSource": "assets/project-shots/pixel-time.jpg",
+      "githubUrl": "https://github.com/daliife/time-dimension-visualiser",
       "highlights": [
-        "Mobile-first static app to find household items",
-        "QR codes for storage spaces and client-side fuzzy search",
-        "Next.js + TypeScript, deployed to GitHub Pages"
+        "Short clip stacked in 3D so time is a spatial axis",
+        "Orbit, scrub and play to read pixel motion trails",
+        "Vite + TypeScript + Three.js with custom GLSL"
       ],
-      "longDescription": "Mobile-first static web app for finding where household items are stored. Tag cupboards and drawers with QR codes, then scan and search by keyword with client-side fuzzy matching. Built with Next.js, TypeScript and Tailwind CSS, with Catalan inventory data and a Catalan, Spanish and English UI, deployed as a static PWA on GitHub Pages."
-    },
-    {
-      "name": "Spritz Reader",
-      "description": "Speed-reading web app using the Spritz technique (spec-driven development)",
-      "url": "https://daliife.github.io/spritz-reader-with-sdd/",
-      "image": "/projects/spritz-reader.webp",
-      "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS"],
-      "category": "personal",
-      "startDate": "2026-05-17",
-      "endDate": "2026-05-25",
-      "imageSource": "assets/project-shots/spritz-reader.jpg",
-      "githubUrl": "https://github.com/daliife/spritz-reader-with-sdd",
-      "highlights": [
-        "Speed-reading web app based on the Spritz RSVP technique",
-        "Built with a spec-driven development workflow",
-        "React + Vite + TypeScript + Tailwind CSS"
-      ],
-      "longDescription": "Browser speed-reading app based on the Spritz RSVP technique: words appear one at a time around a fixed focal point so readers can raise WPM without eye scanning. Built with React, Vite, TypeScript and Tailwind using a spec-driven workflow, with language switching and adjustable reading speeds."
+      "longDescription": "Didactic WebGL demo that samples a short clip into 72 frames and stacks them in space, so time sits beside width and height. The bright sheet is the current frame; fainter planes and a gap control spread the volume until pixel paths read as motion trails. Built with Vite, TypeScript, Three.js and custom GLSL, with three sample clips and orbit, scrub, play and reset controls."
     },
     {
       "name": "Seat RFP",
@@ -401,42 +393,6 @@
       "longDescription": "Academic racing prototype in Unreal Engine 4 with C++ gameplay systems. Focuses on vehicle feel, track flow and HUD feedback in a sci-fi canyon setting — a vertical slice rather than a full commercial release."
     },
     {
-      "name": "Ricardlogic",
-      "description": "Word game inspired by Paraulògic",
-      "url": "https://daliife.github.io/ricardlogic-minigame/",
-      "image": "/projects/ricardlogic.webp",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "category": "personal",
-      "startDate": "2022-02-05",
-      "endDate": "2022-02-12",
-      "imageSource": "assets/project-shots/ricardlogic.jpg",
-      "githubUrl": "https://github.com/daliife/ricardlogic-minigame",
-      "highlights": [
-        "Word game inspired by Paraulògic",
-        "Lightweight HTML / CSS / JavaScript build",
-        "Playable browser minigame"
-      ],
-      "longDescription": "Lightweight browser word game inspired by Paraulògic. Players form Catalan words from a hexagonal letter set with shuffle, delete and score tracking, built with plain HTML, CSS and JavaScript."
-    },
-    {
-      "name": "Portfolio v1",
-      "description": "Previous portfolio version built with Angular",
-      "url": "https://daliife.github.io/dgm-website-angular/",
-      "image": "/projects/portfolio-v1.webp",
-      "technologies": ["Angular", "TypeScript", "SCSS"],
-      "category": "personal",
-      "startDate": "2018-10-13",
-      "endDate": "2023-12-28",
-      "imageSource": "assets/project-shots/portfolio-v1.jpg",
-      "githubUrl": "https://github.com/daliife/dgm-website-angular",
-      "highlights": [
-        "Previous personal portfolio built with Angular",
-        "TypeScript + SCSS component architecture",
-        "Superseded by the current Astro site"
-      ],
-      "longDescription": "First long-lived personal portfolio, built with Angular, TypeScript and SCSS. It established the DGM brand system and project storytelling patterns later refined in the current Astro site."
-    },
-    {
       "name": "AMIGO",
       "description": "Minimal hypercasual minigolf game built with Unity",
       "url": "https://dalife.itch.io/amigo",
@@ -453,24 +409,6 @@
         "Published on itch.io"
       ],
       "longDescription": "Hypercasual minigolf game made in Unity with C# and HLSL. Minimal levels, click-and-drag shots and a bright low-poly look — published on itch.io as a short, approachable play session."
-    },
-    {
-      "name": "Instruments List",
-      "description": "Site to explore instrument families, built with Angular",
-      "url": "https://daliife.github.io/instrumentslist-website/",
-      "image": "/projects/instruments-list.webp",
-      "technologies": ["Angular", "TypeScript", "CSS"],
-      "category": "personal",
-      "startDate": "2018-10-23",
-      "endDate": "2018-10-23",
-      "imageSource": "assets/project-shots/instruments-list.jpg",
-      "githubUrl": "https://github.com/daliife/instrumentslist-website",
-      "highlights": [
-        "Browsable catalogue of instrument families",
-        "Angular + TypeScript frontend",
-        "Exploratory UI for musical instrument taxonomy"
-      ],
-      "longDescription": "Catalan catalogue for exploring musical instrument families. An Angular front end presents instrument cards with expandable detail panels for descriptions, links and media."
     },
     {
       "name": "Light Sorter",

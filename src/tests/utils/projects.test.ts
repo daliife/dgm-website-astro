@@ -19,7 +19,7 @@ describe("slugifyProjectName", () => {
     expect(slugifyProjectName("Orange RFP")).toBe("orange-rfp");
     expect(slugifyProjectName("Spritz Reader")).toBe("spritz-reader");
     expect(slugifyProjectName("Eclipse Viewer")).toBe("eclipse-viewer");
-    expect(slugifyProjectName("Stashly")).toBe("stashly");
+    expect(slugifyProjectName("Pixel Time")).toBe("pixel-time");
     expect(slugifyProjectName("LCARS Weather Console")).toBe(
       "lcars-weather-console",
     );

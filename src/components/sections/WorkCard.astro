@@ -12,6 +12,7 @@ import type { I18nKey } from "../../i18n/en";
 import HighlightListItem from "./HighlightListItem.astro";
 import TimelineMarker from "./TimelineMarker.astro";
 import WorkDates from "./WorkDates.astro";
+import Button from "../ui/Button.astro";
 
 interface Props {
   job: WorkEntry;
@@ -24,6 +25,7 @@ const highlights = job.highlights ?? [];
 const hasSummary = Boolean(job.summary);
 const hasHighlights = highlights.length > 0;
 const hasList = hasSummary || hasHighlights;
+const panelId = `work-details-${jobIndex ?? "notes"}`;
 ---
 
 <article class={`${TIMELINE_ITEM_CLASSES} pb-12`}>
@@ -35,7 +37,12 @@ const hasList = hasSummary || hasHighlights;
     current={!job.endDate}
   />
   <div class="min-w-0 pt-1.5">
-    <header class="mb-6 flex max-w-2xl flex-col gap-2.5">
+    <header
+      class:list={[
+        "flex max-w-2xl flex-col gap-2.5",
+        hasList ? "mb-3" : "mb-6",
+      ]}
+    >
       <h2 class="text-lg leading-snug text-text-primary sm:text-xl">
         <span class="font-semibold" data-i18n={`work.${jobIndex}.position`}>
           {t(`work.${jobIndex}.position` as I18nKey, job.position)}
@@ -62,23 +69,135 @@ const hasList = hasSummary || hasHighlights;
 
     {
       hasList && (
-        <ul class={CONTENT_LIST_CLASSES}>
-          {hasSummary && (
-            <HighlightListItem>
-              <span data-i18n={`work.${jobIndex}.summary`}>
-                {t(`work.${jobIndex}.summary` as I18nKey, job.summary!)}
+        <div>
+          <Button
+            type="button"
+            variant="simple"
+            size="none"
+            className="work-details-toggle group -ml-1 min-h-8 gap-1.5 rounded-sm px-1 text-sm text-text-secondary transition-colors duration-fast ease-out-expo hover:text-text-primary print:hidden"
+            aria-expanded="false"
+            aria-controls={panelId}
+          >
+            <span class="inline-flex items-center gap-1.5">
+              <svg
+                class="h-3.5 w-3.5 shrink-0 group-aria-expanded:rotate-90 motion-safe:transition-transform motion-safe:duration-base motion-safe:ease-out-expo"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 6l6 6-6 6"
+                />
+              </svg>
+              <span
+                class="group-aria-expanded:hidden"
+                data-i18n="ui.experience.expand"
+              >
+                {t("ui.experience.expand")}
               </span>
-            </HighlightListItem>
-          )}
-          {highlights.map((h: string, hIndex: number) => (
-            <HighlightListItem>
-              <span data-i18n={`work.${jobIndex}.highlights.${hIndex}`}>
-                {t(`work.${jobIndex}.highlights.${hIndex}` as I18nKey, h)}
+              <span
+                class="hidden group-aria-expanded:inline"
+                data-i18n="ui.experience.collapse"
+              >
+                {t("ui.experience.collapse")}
               </span>
-            </HighlightListItem>
-          ))}
-        </ul>
+            </span>
+            <span
+              class="sr-only"
+              data-details-position
+              data-i18n={`work.${jobIndex}.position`}
+            >
+              {t(`work.${jobIndex}.position` as I18nKey, job.position)}
+            </span>
+            <span class="sr-only" data-details-company>
+              {job.company}
+            </span>
+          </Button>
+          <ul
+            id={panelId}
+            class={`${CONTENT_LIST_CLASSES} mt-4 hidden print:block`}
+          >
+            {hasSummary && (
+              <HighlightListItem>
+                <span data-i18n={`work.${jobIndex}.summary`}>
+                  {t(`work.${jobIndex}.summary` as I18nKey, job.summary!)}
+                </span>
+              </HighlightListItem>
+            )}
+            {highlights.map((h: string, hIndex: number) => (
+              <HighlightListItem>
+                <span data-i18n={`work.${jobIndex}.highlights.${hIndex}`}>
+                  {t(`work.${jobIndex}.highlights.${hIndex}` as I18nKey, h)}
+                </span>
+              </HighlightListItem>
+            ))}
+          </ul>
+        </div>
       )
     }
   </div>
 </article>
+
+<script>
+  import { pageScopedController } from "../../utils/motion";
+
+  document.addEventListener("astro:page-load", () => {
+    const { signal } = pageScopedController();
+
+    const labelFor = (button: HTMLButtonElement) => {
+      const open = button.getAttribute("aria-expanded") === "true";
+      const action =
+        button
+          .querySelector(
+            open
+              ? "[data-i18n='ui.experience.collapse']"
+              : "[data-i18n='ui.experience.expand']",
+          )
+          ?.textContent?.trim() ?? "";
+      const position =
+        button.querySelector("[data-details-position]")?.textContent?.trim() ??
+        "";
+      const company =
+        button.querySelector("[data-details-company]")?.textContent?.trim() ??
+        "";
+      const context = [position, company].filter(Boolean).join(", ");
+      if (!action) return;
+      button.setAttribute(
+        "aria-label",
+        context ? `${action}, ${context}` : action,
+      );
+    };
+
+    document.querySelectorAll(".work-details-toggle").forEach((button) => {
+      if (!(button instanceof HTMLButtonElement)) return;
+      const panelId = button.getAttribute("aria-controls");
+      const panel = panelId ? document.getElementById(panelId) : null;
+      if (!panel) return;
+
+      const syncLabel = () => labelFor(button);
+      syncLabel();
+      const labels = new MutationObserver(syncLabel);
+      labels.observe(button, {
+        subtree: true,
+        characterData: true,
+        childList: true,
+      });
+      signal.addEventListener("abort", () => labels.disconnect());
+
+      button.addEventListener(
+        "click",
+        () => {
+          const open = button.getAttribute("aria-expanded") !== "true";
+          button.setAttribute("aria-expanded", String(open));
+          panel.classList.toggle("hidden", !open);
+          syncLabel();
+        },
+        { signal },
+      );
+    });
+  });
+</script>
